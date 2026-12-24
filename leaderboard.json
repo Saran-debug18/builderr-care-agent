@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T19:52:37Z",
+  "generated_at_utc": "2026-12-24T00:03:52Z",
   "as_of_market_date": "2026-12-23",
   "round_start": "2026-06-02",
   "start_cash": 100000.0,
@@ -8,17 +8,17 @@
     {
       "name": "vol-target",
       "label": "reference",
-      "equity": 99980.39,
-      "pnl": -19.61,
-      "ret": -0.0002,
+      "equity": 100057.76,
+      "pnl": 57.76,
+      "ret": 0.0006,
       "trades": 15
     },
     {
       "name": "sankeerth",
       "label": "round 1 \u00b7 entrant",
-      "equity": 96108.14,
-      "pnl": -3891.86,
-      "ret": -0.0389,
+      "equity": 96149.55,
+      "pnl": -3850.45,
+      "ret": -0.0385,
       "trades": 123
     },
     {
@@ -32,33 +32,33 @@
     {
       "name": "sector-rotation",
       "label": "reference",
-      "equity": 95823.11,
-      "pnl": -4176.89,
-      "ret": -0.0418,
+      "equity": 95885.05,
+      "pnl": -4114.95,
+      "ret": -0.0411,
       "trades": 11
     },
     {
       "name": "drawdown-momentum",
       "label": "house \u00b7 the bar to beat",
-      "equity": 93358.7,
-      "pnl": -6641.3,
-      "ret": -0.0664,
+      "equity": 93390.27,
+      "pnl": -6609.73,
+      "ret": -0.0661,
       "trades": 138
     },
     {
       "name": "opu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 92929.87,
-      "pnl": -7070.13,
-      "ret": -0.0707,
+      "equity": 92987.69,
+      "pnl": -7012.31,
+      "ret": -0.0701,
       "trades": 57
     },
     {
       "name": "dual-momentum-rotation",
       "label": "house \u00b7 all-weather",
-      "equity": 92424.75,
-      "pnl": -7575.25,
-      "ret": -0.0758,
+      "equity": 92528.55,
+      "pnl": -7471.45,
+      "ret": -0.0747,
       "trades": 14
     },
     {
@@ -72,25 +72,25 @@
     {
       "name": "nagarjuna",
       "label": "round 1 \u00b7 entrant",
-      "equity": 91572.66,
-      "pnl": -8427.34,
-      "ret": -0.0843,
+      "equity": 91636.64,
+      "pnl": -8363.36,
+      "ret": -0.0836,
       "trades": 119
     },
     {
       "name": "ai-momentum-basket",
       "label": "house \u00b7 aggressive",
-      "equity": 90465.19,
-      "pnl": -9534.81,
-      "ret": -0.0953,
+      "equity": 90757.31,
+      "pnl": -9242.69,
+      "ret": -0.0924,
       "trades": 13
     },
     {
       "name": "balaji",
       "label": "round 1 \u00b7 entrant",
-      "equity": 89678.35,
-      "pnl": -10321.65,
-      "ret": -0.1032,
+      "equity": 89739.57,
+      "pnl": -10260.43,
+      "ret": -0.1026,
       "trades": 103
     },
     {
@@ -104,49 +104,49 @@
     {
       "name": "harsimran",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87884.17,
-      "pnl": -12115.83,
-      "ret": -0.1212,
+      "equity": 87892.26,
+      "pnl": -12107.74,
+      "ret": -0.1211,
       "trades": 332
     },
     {
       "name": "robert",
       "label": "round 1 \u00b7 entrant",
-      "equity": 87581.35,
-      "pnl": -12418.65,
-      "ret": -0.1242,
+      "equity": 87604.92,
+      "pnl": -12395.08,
+      "ret": -0.124,
       "trades": 185
     },
     {
       "name": "zaid",
       "label": "round 1 \u00b7 entrant",
-      "equity": 83899.68,
-      "pnl": -16100.32,
-      "ret": -0.161,
+      "equity": 83955.74,
+      "pnl": -16044.26,
+      "ret": -0.1604,
       "trades": 213
     },
     {
       "name": "shyam",
       "label": "round 1 \u00b7 entrant",
-      "equity": 81115.97,
-      "pnl": -18884.03,
-      "ret": -0.1888,
+      "equity": 81165.16,
+      "pnl": -18834.84,
+      "ret": -0.1883,
       "trades": 90
     },
     {
       "name": "mohit",
       "label": "round 1 \u00b7 entrant",
-      "equity": 72389.79,
-      "pnl": -27610.21,
-      "ret": -0.2761,
+      "equity": 72455.38,
+      "pnl": -27544.62,
+      "ret": -0.2754,
       "trades": 160
     },
     {
       "name": "siddu",
       "label": "round 1 \u00b7 entrant",
-      "equity": 71946.32,
-      "pnl": -28053.68,
-      "ret": -0.2805,
+      "equity": 71959.38,
+      "pnl": -28040.62,
+      "ret": -0.2804,
       "trades": 272
     },
     {
